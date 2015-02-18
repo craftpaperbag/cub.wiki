@@ -31,6 +31,8 @@ Cub has CRUD interfaces of Github issues.
           u ###
     $ cub tag ###
           t ###
+    $ cub untag ###
+          ut ###
 
 ### DELETE
 
