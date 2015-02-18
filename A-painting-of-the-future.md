@@ -20,6 +20,7 @@ Cub has CRUD interfaces of Github issues.
     $ cub issue ###
           i ###
           ###
+    $ cub tags
     $ cub graph
 
 ### UPDATE
