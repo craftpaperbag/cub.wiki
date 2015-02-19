@@ -6,6 +6,7 @@ So most of them cannot use yet.
 
 # Interfaces
 
+## CRUD
 Cub has CRUD interfaces of Github issues.
 
 ### CREATE
@@ -27,8 +28,8 @@ Cub has CRUD interfaces of Github issues.
 
     $ cub edit ###
           e ###
-    $ cub update ###
-          u ###
+    $ cub comment ###
+          co ###
     $ cub tag ###
           t ###
     $ cub untag ###
@@ -38,3 +39,33 @@ Cub has CRUD interfaces of Github issues.
 
     $ cub close ###
           c ###
+
+---
+## Settings
+About cub self settings.
+
+### Set a config
+
+    $ cub set user craftpaperbag
+
+### Get all configs
+
+    $ cub set
+
+### Version-up
+
+    $ cub upgrade
+---
+
+# Install
+
+single .sh file published at github
+
+    $ install-cub.sh
+
+---
+# Uninstall
+
+single command
+
+    $ cub uninstall
